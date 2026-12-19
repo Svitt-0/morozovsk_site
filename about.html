@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Морозовск — О разработчике</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <h1 class="logo"><i class="fas fa-city"></i> Морозовск</h1>
+            <nav id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html" class="active">О разработчике</a></li>
+                    <li><a href="history.html">История</a></li>
+                    <li><a href="infrastructure.html">Инфраструктура</a></li>
+                    <li><a href="culture.html">Культура</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="developer">
+            <h2>О разработчике</h2>
+            <div class="developer-info">
+                <figure class="developer-photo">
+                    <img src="img/developer.jpg" alt="Фото разработчика">
+                    <figcaption>Разработчик сайта</figcaption>
+                </figure>
+                <article class="bio">
+                    <h3>Краткая биография</h3>
+                    <p>Меня зовут <strong>Ульяна Мальченко</strong>. Я студентка, изучающая веб-технологии. Этот сайт — моя практическая работа по HTML и CSS.</p>
+                    <p>В процессе работы я освоила семантическую разметку, стилизацию через SCSS, адаптивную вёрстку и публикацию проектов на GitHub.</p>
+                </article>
+            </div>
+
+            <section class="skills">
+                <h3>Уровень владения навыками</h3>
+                <div class="skill">
+                    <span class="skill-name">HTML</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">CSS / SCSS</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
+                    <span class="skill-percent">65%</span>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">JavaScript</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 60%"></div></div>
+                    <span class="skill-percent">40%</span>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">Git / GitHub</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 70%"></div></div>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <p>Прогресс: <progress value="90" max="100">90%</progress></p>
+            </section>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Морозовск — история и культура. Учебный проект.</p>
+    </footer>
+</body>
+</html>
